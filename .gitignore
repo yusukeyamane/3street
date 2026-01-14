@@ -1,0 +1,8 @@
+# Screenshots (development only)
+screenshot*.png
+
+# macOS
+.DS_Store
+
+# Tool results
+.claude/

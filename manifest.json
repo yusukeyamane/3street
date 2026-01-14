@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "草野球公園3番地 - 終了項目非表示",
+  "version": "1.0",
+  "description": "bp3street.comで「終了」となっている項目を非表示にします",
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": ["*://bp3street.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_end",
+      "all_frames": true
+    }
+  ]}
